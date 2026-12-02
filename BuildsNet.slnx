@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/BuildsNet/BuildsNet.csproj" />
+  <Project Path="tests/BuildsNet.Tests/BuildsNet.Tests.csproj" />
+</Solution>
